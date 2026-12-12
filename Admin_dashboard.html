@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<head>
+    <title>FarmFlow</title>
+
+  <style>
+    body {
+      background-color: #CFFFE5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      border: 3px solid black;
+      min-height: 50vh;
+      box-sizing: border-box;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #166b45;
+    }
+
+    .report-summary {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 25px auto;
+    }
+
+    .summary-box {
+      background-color: white;
+      border: 1px solid #A8D5B9;
+      border-radius: 8px;
+      padding: 15px 20px;
+      min-width: 150px;
+    }
+
+    .summary-box h3 {
+      color: #26734D;
+      margin: 0 0 8px;
+    }
+
+    .summary-box p {
+      color: #166b45;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .button {
+      display: block;
+      background-color: #166b45;
+      color: white;
+      padding: 15px 25px;
+      margin: 10px auto;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background-color: #105436;
+    }
+
+    @media (max-width: 600px) {
+      .report-summary {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <img
+    src="file:///C:/Users/Rajadharani%20R/Downloads/FarmFlow%20Agricultural%20Procurement%20Emblem.png"
+    alt="FarmFlow logo"
+    width="150"
+  >
+
+  <h1>FarmFlow Admin</h1>
+  <p>Manage the farmer procurement service</p>
+
+  <div class="report-summary">
+    <div class="summary-box">
+      <h3>Total Reports</h3>
+      <p>12</p>
+    </div>
+
+    <div class="summary-box">
+      <h3>Pending Review</h3>
+      <p>3</p>
+    </div>
+
+    <div class="summary-box">
+      <h3>Resolved Reports</h3>
+      <p>9</p>
+    </div>
+
+    <div class="summary-box">
+      <h3>Submitted This Month</h3>
+      <p>1</p>
+    </div>
+  </div>
+
+  <button class="button">Manage Farmers</button>
+  <button class="button">Manage Procurement Centers</button>
+  <button class="button">Moniter reports</button>
+</body>
+</html>

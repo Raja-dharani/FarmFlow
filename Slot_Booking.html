@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FarmFlow Slot Booking</title>
+</head>
+
+<style>
+    body{
+      
+      background-color: #CFFFE5;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      border: 3px solid black;
+      min-height: 90vh;
+      box-sizing:border-box;
+      padding:20px;
+    }
+</style>
+<center>
+
+    <h1>FarmFlow</h1>
+    <h3>Farmer Slot Booking Form</h3>
+
+    <form>
+        <table cellpadding="8">
+
+            <tr>
+                <td><b>Farmer Name</b>:</td>
+                <td><input type="text" placeholder="Enter Name" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Mobile Number</b>:</td>
+                <td><input type="tel" placeholder="Enter Mobile Number" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Farmer ID</b>:</td>
+                <td><input type="text" placeholder="Enter Farmer ID" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Crop Name</b>:</td>
+                <td>
+                    <select required>
+                        <option value="">Select Crop</option>
+                        <option>Paddy</option>
+                        <option>Wheat</option>
+                        <option>Maize</option>
+                        <option>Groundnut</option> 
+                        <option>Multiple Crops</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Quantity (KG)</b>:</td>
+                <td><input type="number" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Procurement Centre</b>:</td>
+                <td>
+                    <select required>
+                        <option value="">Select Center</option>
+                        <option>Coimbatore</option>
+                        <option>Tiruppur</option>
+                        <option>Erode</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Booking Date</b>:</td>
+                <td><input type="date" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Time Slot</b>:</td>
+                <td>
+                    <select required>
+                        <option value="">Select Slot</option>
+                        <option>9 AM - 11 AM</option>
+                        <option>11 AM - 1 PM</option>
+                        <option>2 PM - 4 PM</option>
+                    </select>
+                </td>
+            </tr>
+
+
+<tr>
+                               <td colspan="2" align="center">
+                    <input type="submit" value="Book Slot">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+    <h3>Thank You!</h3>
+
+</center>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Farmer Registration Form</title>
+</head>
+<style>
+    body {
+      background-color: #CFFFE5;
+      font-family: Arial, sans-serif;
+border: 3px solid black;
+min-height: 90vh;
+      box-sizing:border-box;
+padding:20px;
+}
+h1 {
+      color: #04AA6D;
+    }
+
+</style>
+
+<body>
+
+    <h1>FarmFlow Farmer Registration Form</h1>
+
+    <form style="background-color :White">
+
+        <fieldset>
+
+            <legend>Farmer Details</legend>
+
+            <!-- Name -->
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name">
+
+
+            <br><br>
+
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password"
+                   placeholder="Enter your password">
+
+            <br><br>
+
+            <!-- Phone -->
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter phone number">
+
+            <br><br>
+
+
+            <!-- DOB -->
+            <label for="dob">DOB:</label>
+            <input type="date" id="dob"
+                 placeholder="Enter your DOB"> 
+
+            <br><br>          
+
+
+            <!-- Gender -->
+            <label>Gender:</label>
+
+            <input type="radio" name="gender" value="male">
+            <label>Male</label>
+
+            <input type="radio" name="gender" value="female">
+            <label>Female</label>
+
+            <br><br>
+
+            <label for="photo">Upload Your Photo:</label>
+            <br>
+            <input type="file" id="photo" name="photo" accept="image/*">
+           <br><br>
+
+
+           <label for="aadhaar">Aadhaar Number:</label>
+          <input type="text" id="aadhaar" name="aadhaar"
+           maxlength="12"
+         pattern="[0-9]{12}"
+          placeholder="Enter 12-digit Aadhaar number"
+         required>
+         <br><br>
+
+ <label for="famerid">Farmer ID:</label>
+          <input type="text" id="farmerid" name="farmerid"
+           maxlength="12"
+         pattern="[0-9]{12}"
+          placeholder="Enter Farmer ID"
+         required>
+         <br><br>
+
+
+            <!-- Address -->
+            <label for="address">Address:</label>
+            <br>
+
+            <textarea id="address"
+                      rows="5"
+                      cols="40"
+                      placeholder="Enter your address">
+            </textarea>
+
+            <br><br>
+
+<!-- Land Address -->
+            <label for="laddress">Land Address:</label>
+            <br>
+
+            <textarea id="laddress"
+                      rows="5"
+                      cols="40"
+                      placeholder="Enter your land address">
+            </textarea>
+
+            <br><br>
+
+            <!-- Buttons -->
+            <button type="submit">Register</button>
+
+            <button type="reset">Clear</button>
+
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>

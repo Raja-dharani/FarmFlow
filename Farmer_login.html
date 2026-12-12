@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Farmer login</title>
+</head>
+<style>
+    body {
+      background-color: #CFFFE5;
+      font-family: Arial, sans-serif;
+border: 3px solid black;
+min-height: 50vh;
+      box-sizing:border-box;
+padding:20px;
+}
+</style>
+
+<body>
+<center>
+<img src="C:\Users\Rajadharani R\Downloads\FarmFlow Agricultural Procurement Emblem.png" alt="App logo" width="150">
+</center>
+
+
+    <h1>Farmer Login</h1>
+
+    <form style="background-color: White">
+
+        <fieldset>
+
+            <legend>Farmer Login</legend>
+
+            <!--Phone number -->
+            <label for="phno">Phone number:</label>
+            <input type="text" id="phno"
+                   placeholder="Enter your Phone number" pattern="[0-9]{10}" required>
+
+            <br><br>
+
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password"
+                   placeholder="Enter your password" required>
+
+            <br><br>
+
+
+            <button type="button" onclick="FarmerLogin()">LOGIN</button>
+            <br><br>
+
+          
+</fieldset>
+
+    </form>
+<script>
+function FarmerLogin() {
+    var username = document.getElementById("phno").value;
+    var password = document.getElementById("password").value;
+
+    var correctUsername = "1234567890";
+    var correctPassword = "Farmer123";
+
+    if (username === correctUsername && password === correctPassword) {
+        alert("Login Successful!");
+        window.location.href = "farmer_dashboard.html";
+    }
+    else {
+        alert("Invalid Username or Password!");
+    }
+}
+</script>
+
+
+</body>
+
+</html>
